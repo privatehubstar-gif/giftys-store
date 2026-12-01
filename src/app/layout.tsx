@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   description:
     "Quality handbags and fashion accessories for the modern woman. Carry Elegance, Always. Order on WhatsApp, with nationwide delivery available.",
-  keywords: "handbags, fashion accessories, Uyo, Akwa Ibom, Lagos, Lekki, Nigeria, tote bags, top-handle bags, Gifty's Store",
+  keywords: "handbags, fashion accessories, Uyo, Akwa Ibom, Lagos, Lekki, Nigeria, office bags, top-handle bags, Gifty's Store",
   openGraph: {
     title: "Gifty's Store | Carry Elegance, Always.",
     description: "Handbags & fashion accessories for the modern woman. Uyo & Lagos.",

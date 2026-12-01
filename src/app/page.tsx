@@ -76,8 +76,8 @@ export default function HomePage() {
                 <div className="absolute left-[4%] top-0 w-[62%] h-[80%] p-1.5 border border-gold/70 rounded-t-[999px]">
                   <ImageSlot
                     src="/images/cream-plaid-tote.jpg"
-                    alt="Cream plaid tote"
-                    label="Cream plaid tote"
+                    alt="Cream plaid office bag"
+                    label="Cream plaid office bag"
                     className="h-full w-full rounded-t-[999px]"
                     sizes="(max-width: 1024px) 60vw, 30vw"
                     priority
@@ -100,7 +100,7 @@ export default function HomePage() {
                 <div className="absolute right-[6%] bottom-[2%] w-[46%] aspect-square rounded-full border-4 border-white shadow-lg overflow-hidden">
                   <ImageSlot
                     src="/images/beige-monogram-bag-set.jpg"
-                    alt="Beige monogram tote with matching clutch"
+                    alt="Beige monogram office bag with matching clutch"
                     label="Bag set"
                     className="h-full w-full"
                     sizes="(max-width: 1024px) 46vw, 23vw"
