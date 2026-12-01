@@ -131,7 +131,7 @@ export default function ProductPage() {
             {[
               { title: "Material & size", body: `${product.material}. Size: ${product.size}.` },
               { title: "Care", body: product.care },
-              { title: "Delivery & returns", body: "Free delivery in Lekki on orders above ₦100,000. Nationwide delivery available. Contact us within 48 hours of delivery for any issue; items must be unused with tags." },
+              { title: "Delivery & returns", body: "Nationwide delivery available. The delivery fee depends on where you are and is confirmed on WhatsApp before you pay. Contact us within 48 hours of delivery for any issue; items must be unused with tags." },
             ].map((item) => (
               <details key={item.title} className="border-b border-line group">
                 <summary className="flex items-center justify-between py-4 text-sm tracking-wide">
